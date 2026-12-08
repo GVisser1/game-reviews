@@ -51,7 +51,7 @@
     "react-docgen": "8.0.4",
     "remark-frontmatter": "5.0.0",
     "remark-mdx-frontmatter": "6.0.0",
-    "supabase": "2.122.1",
+    "supabase": "3.4.0",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
     "vite-plus": "1.6.0",
