@@ -32,14 +32,8 @@
     },
     {
       "matchManagers": ["npm"],
-      "matchUpdateTypes": ["patch"],
+      "matchUpdateTypes": ["minor", "patch"],
       "minimumReleaseAge": "3 days",
-      "automerge": false
-    },
-    {
-      "matchManagers": ["npm"],
-      "matchUpdateTypes": ["minor"],
-      "minimumReleaseAge": "7 days",
       "automerge": false
     },
     {
@@ -68,9 +62,10 @@
       "groupName": "tanstack router and start"
     },
     {
-      "description": "The vite and vitest overrides in pnpm-workspace.yaml must match vite-plus: https://github.com/voidzero-dev/vite-plus/issues/2356",
+      "description": "The vite and vitest overrides in pnpm-workspace.yaml must match vite-plus, so they share one release age: https://github.com/voidzero-dev/vite-plus/issues/2356",
       "matchPackageNames": ["vite-plus", "@voidzero-dev/vite-plus-*", "vitest"],
-      "groupName": "vite-plus"
+      "groupName": "vite-plus",
+      "minimumReleaseAge": "3 days"
     }
   ]
 }
