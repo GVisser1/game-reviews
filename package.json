@@ -34,7 +34,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
-    "@cloudflare/workers-types": "5.20261209.1",
+    "@cloudflare/workers-types": "5.20261217.1",
     "@mdx-js/rollup": "3.1.1",
     "@playwright/test": "1.66.0",
     "@tailwindcss/vite": "4.3.5",
@@ -51,9 +51,9 @@
     "react-docgen": "8.0.5",
     "remark-frontmatter": "5.0.0",
     "remark-mdx-frontmatter": "6.0.0",
-    "supabase": "3.6.0",
+    "supabase": "3.7.0",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite-plus": "1.11.1",
     "wrangler": "^4.162.0"
   },
