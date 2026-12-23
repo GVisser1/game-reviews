@@ -10,7 +10,12 @@ permissions:
 jobs:
   playwright:
     timeout-minutes: 15
-    runs-on: macos-latest
+    runs-on: ubuntu-24.04-arm
+    container:
+      # Has the browsers preinstalled, so its version must match @playwright/test
+      image: mcr.microsoft.com/playwright:v1.66.0-noble
+      # Firefox refuses to start as root with GitHub's home folder
+      options: --user 1001
     strategy:
       fail-fast: false
       matrix:
@@ -34,11 +39,6 @@ jobs:
 
       - name: Install dependencies
         run: pnpm i --frozen-lockfile
-
-      - name: Install Playwright browser
-        # Normally well under a minute; fail fast instead of hanging if a download stalls.
-        timeout-minutes: 5
-        run: pnpm exec playwright install --with-deps ${{ matrix.project }}
 
       - name: Run E2E tests
         # The pattern includes a browser's variants, like chromium-dark.
