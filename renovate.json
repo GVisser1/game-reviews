@@ -57,6 +57,17 @@
       "automerge": false
     },
     {
+      "description": "The e2e workflow's Playwright image must match @playwright/test, so update them in one PR",
+      "matchPackageNames": ["@playwright/test", "mcr.microsoft.com/playwright"],
+      "groupName": "Playwright"
+    },
+    {
+      "description": "MCR has no release timestamps, so a minimum release age would hold the image back forever and split it from @playwright/test, whose own age already gates the group",
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["mcr.microsoft.com/playwright"],
+      "minimumReleaseAge": null
+    },
+    {
       "description": "TanStack Start requires a matching TanStack Router version, so they always update together.",
       "matchPackageNames": ["@tanstack/react-router", "@tanstack/react-start"],
       "groupName": "tanstack router and start"
