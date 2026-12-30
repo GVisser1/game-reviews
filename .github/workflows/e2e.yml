@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-24.04-arm
     container:
       # Has the browsers preinstalled, so its version must match @playwright/test
-      image: mcr.microsoft.com/playwright:v1.66.0-noble
+      image: mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199
       # Firefox refuses to start as root with GitHub's home folder
       options: --user 1001
     strategy:
